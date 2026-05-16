@@ -40,6 +40,6 @@
     "@mozilla/readability": "^0.6.0",
     "jsdom": "^29.0.1",
     "turndown": "^7.2.4",
-    "yaml": "^2.7.0"
+    "yaml": "^2.9.0"
   }
 }
